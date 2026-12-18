@@ -27,4 +27,4 @@ This project predicts the next word based on previously given sentences using Na
 2. Run main.py.
 3. Enter the required words.
 4. View the predicted next word.
-5.
+  
